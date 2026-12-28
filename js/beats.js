@@ -108,6 +108,18 @@ const beats = [
     tag: "SENTIMIENTO"
     },
 
+        {
+    id: 9,
+    title: "DETROIT TYPE Beat QUERER QUERERNOS",
+    genre: "Detroit",
+    bpm: 102,
+
+    price: "Consultar precio",
+    audio: "assets/beats/DETROIT SAMPLE CANSERBERO.mp3",
+    cover: "assets/logo2.png",
+    tag: "SENTIMIENTO"
+    },
+
 ];
 
 const beatGrid = document.getElementById("beatGrid");

@@ -120,6 +120,18 @@ const beats = [
     tag: "SENTIMIENTO"
     },
 
+          {
+    id: 10,
+    title: "DEMBOW TIPO REPARTO",
+    genre: "Dembow",
+    bpm: 115,
+
+    price: "Consultar precio",
+    audio: "assets/beats/DEMBOW TIPO MALCON K.mp3",
+    cover: "assets/logo2.png",
+    tag: "Dembow"
+    },
+
 ];
 
 const beatGrid = document.getElementById("beatGrid");
